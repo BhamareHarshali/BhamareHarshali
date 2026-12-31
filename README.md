@@ -1,8 +1,12 @@
 # 👋 Hi, I'm Harshali Bhamare
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=750&lines=Python+Developer;AI+%26+Backend+Developer;Building+Real-World+Projects;Exploring+LLMs+%26+MCP+Servers](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=25\&duration=3000\&pause=1000\&color=00E5A8\&center=true\&vCenter=true\&width=750\&lines=Python+Developer;AI+%26+Backend+Developer;Building+Real-World+Projects;Exploring+LLMs+%26+MCP+Servers)" />
-\</p>
+### Python Developer | Backend & AI Engineering
+
+Building practical software solutions with Python, backend technologies, and emerging AI tools.
+
+I focus on developing secure applications, REST APIs, AI-powered systems, and scalable software projects.
+
+**Core Technologies:** Python · FastAPI · Flask · MySQL · Docker · MCP · React
 
 ## 💻 Software Developer | Python | AI | Full Stack Development
 
