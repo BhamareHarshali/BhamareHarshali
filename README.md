@@ -1,209 +1,225 @@
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Hi+👋+I'm+Harshali+Bhamare;Python+Developer;Full+Stack+Developer;Building+Real+World+Projects" />
-</p>
+# 👋 Hi, I'm Harshali Bhamare
 
-# Hi 👋, I'm Harshali Dipak Bhamare
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=750&lines=Python+Developer;AI+%26+Backend+Developer;Building+Real-World+Projects;Exploring+LLMs+%26+MCP+Servers](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=25\&duration=3000\&pause=1000\&color=00E5A8\&center=true\&vCenter=true\&width=750\&lines=Python+Developer;AI+%26+Backend+Developer;Building+Real-World+Projects;Exploring+LLMs+%26+MCP+Servers)" />
+\</p>
 
-## 💻 Software Developer | Python | Web Development
+## 💻 Software Developer | Python | AI | Full Stack Development
 
-I am a Computer Science Engineering graduate focused on Python Development and Full Stack Web Development. I build real-world applications using Python, Django, PHP, MySQL, and modern web technologies. I enjoy solving programming problems, designing practical solutions, and continuously improving my software development skills.
+I'm a passionate developer focused on Python development, backend engineering, AI-powered applications, and modern web technologies.
 
------
-## 👨‍💻 Professional Summary
-
-Computer Science Engineering graduate with hands-on experience in Python programming, Object-Oriented Programming, Web Development, and Database Management. Skilled in developing real-world applications, automation scripts, and full-stack projects. Looking for opportunities to contribute as a Software Developer and grow with innovative teams.
+I enjoy building practical projects, exploring AI technologies, solving programming problems, and continuously improving my development skills.
 
 ---
+
+## 🚀 About Me
+
+- 🐍 Interested in Python and Backend Development.
+- 🤖 Exploring Artificial Intelligence, LLMs and MCP.
+- 🔐 Building privacy-focused AI applications.
+- 💻 Developing real-world software projects.
+- 🌱 Continuously learning new technologies.
+- 🎯 Goal: Grow as a Software and AI Developer.
+
+---
+
 ## 🛠️ Technical Skills
 
-### Programming Languages
-Python | JavaScript | PHP | SQL
+**Programming Languages**
 
-### Backend Development
-Django | Flask | MySQL
-
-### Frontend Development
-HTML | CSS | JavaScript | Bootstrap
-
-### Tools
-Git | GitHub | VS Code | XAMPP
-
-## 🚀 Current Focus
-
-- 🚀 Building Python and Full Stack applications
-- 🐍 Developing projects using Python, Django and MySQL
-- 🧠 Improving Data Structures & Algorithms skills
-- 💻 Preparing production-ready software projects
-
-## 👩‍💻 About Me
-
-- 🎓 B.Tech in Computer Science Engineering
-- 🌱 Currently learning Python, Django, PHP & MySQL
-- 💡 Interested in Software Development and Full Stack Development
-- 📚 Solving Python programming problems daily
-- 🎯 Goal: Become a Software Developer
-
----
-
-## 🚀 Skills
-
-### Programming Languages
 - Python
 - JavaScript
-- PHP
 - SQL
 
-### Web Development
+**Backend Development**
+
+- Flask
+- FastAPI
+- REST APIs
+- MySQL
+- SQLite
+
+**Frontend Development**
+
 - HTML
 - CSS
-- Django
-- MySQL
+- JavaScript
+- React
+- Tailwind CSS
 
-### Tools
-- Git
-- GitHub
+**AI & Emerging Technologies**
+
+- Large Language Models (LLMs)
+- Model Context Protocol (MCP)
+- Prompt Engineering
+- PII Detection & Masking
+- AI Integration
+
+**Tools & Technologies**
+
+- Git & GitHub
 - VS Code
-- XAMPP
+- Docker
+- Postman
+- Godot
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🔐 1. PII Guardrails Gateway
 
-### 🤖 ChatBirdie - Python AI Chatbot
+A privacy-focused AI gateway that detects and masks Personally Identifiable Information (PII) before sending user messages to an LLM.
 
-Desktop chatbot application developed using Python and Tkinter.
+**Key Features**
 
-**Technologies:**
-Python | Tkinter | OOP
+- Detects sensitive information such as names, emails and phone numbers.
+- Masks and restores sensitive information.
+- Supports Indian PII validation.
+- FastAPI-based backend.
+- LLM integration.
+- Dashboard with request statistics.
+- Privacy-focused processing.
 
----
+**Technologies:** Python | FastAPI | spaCy | Docker | HTML | CSS | JavaScript
 
-### 📱 Mobile Shop Management System
+**Demo:** [Watch LLM Router Demo](docs/llm-router-demo.mp4)
 
-A Python-based inventory and billing management system.
-
-**Features:**
-- Product management
-- Customer management
-- Seller management
-- File handling
-
-**Technologies:**
-Python | OOP | File Handling
-
----
-
-### 🏢 NGO Management System
-
-Web-based NGO management application.
-
-**Features:**
-- Admin dashboard
-- Database management
-- User management
+**Dashboard Preview:**
 
 
-**Technologies:**
-PHP | MySQL | HTML | CSS
 
 ---
 
-### 🌾 AnaajSuraksha
+### 🤖 2. Personal Data MCP Server
 
-Research-based project for grain quality monitoring and supply chain security.
+A secure Model Context Protocol (MCP) server that allows AI assistants to interact with personal data through structured tools.
 
-**Technologies:**
-Python | Machine Learning | Image Processing
+**Key Features**
 
----
+- 10 MCP tools for notes, expenses and tasks.
+- Read-only mode by default.
+- Optional read-write access.
+- Audit logging.
+- Secure delete preview and confirmation.
+- Docker support.
+- Persistent data storage.
 
-## 📘 Python Learning Journey
-
-A comprehensive collection of Python programs covering Core Python concepts, Object-Oriented Programming (OOP), Functions, File Handling, Data Structures, Searching & Sorting Algorithms, Pattern Programs, and Practice Problems.
-
-✨ **Features**
-- 📚 10+ Python modules
-- 🧩 250+ practice programs
-- 🏗️ Object-Oriented Programming
-- 📂 File Handling
-- 🔍 Searching & Sorting Algorithms
-- 💡 Beginner-friendly examples
-
-🔗 **Repository:** [Python Learning Journey](https://github.com/BhamareHarshali/Python_Learning_Journey)
+**Technologies:** Python | MCP | Docker | Pytest
 
 ---
 
-## 📈 Currently Learning
+### 🏢 3. Digital Ration Card System
 
-- Django
-- PHP
-- MySQL
-- Git & GitHub
-- Data Structures & Algorithms
+A web-based application designed to manage digital ration card-related information.
+
+**Key Features**
+
+- Digital ration card management.
+- User information management.
+- Database integration.
+- Structured application workflow.
+
+**Technologies:** Python | Web Technologies | Database Management
 
 ---
-## 📜 Certifications
 
-- 🏅 Python Programming
-- 🏅 JavaScript Fundamentals
-- 🏅 Deloitte Data Analytics Job Simulation
-- 🏅 Web Development Internship – YBI Foundation
+### 📱 4. Mobile Shop Management System
+
+A Python-based application for managing mobile shop operations.
+
+**Key Features**
+
+- Product management.
+- Customer management.
+- Seller management.
+- Inventory management.
+- Billing functionality.
+- File handling.
+
+**Technologies:** Python | OOP | File Handling
+
+---
+
+### 🎮 5. Cat Adventure – Godot Game
+
+A 2D game development project built using Godot Engine.
+
+**Key Features**
+
+- Player movement and jumping.
+- Coin collection.
+- Score management.
+- Level design.
+- Game mechanics.
+
+**Technologies:** Godot 4 | GDScript | Game Development
+
+---
+
+## 📚 Python Learning Journey
+
+A collection of Python programs and practice exercises covering:
+
+- Core Python.
+- Object-Oriented Programming.
+- Functions.
+- File Handling.
+- Data Structures.
+- Searching and Sorting Algorithms.
+- Programming Practice Problems.
+
+🔗 [Python Learning Journey](https://github.com/BhamareHarshali/Python_Learning_Journey)
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python Development
+- AI Engineering
+- Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- Prompt Engineering
+- Backend Development
+- Data Structures and Algorithms
+
+---
 
 ## 🏆 Achievements
 
-- 🥈 2nd Rank – State Level Electronics Exhibition
-- 🚀 Participated in Bharatiya Antariksha Hackathon
-- 💻 Built multiple Python and Web Development projects
-  
-## 📫 Let's Connect
+- 🥈 2nd Rank – State Level Electronics Exhibition.
+- 🚀 Participated in Bharatiya Antariksha Hackathon.
+- 💻 Built multiple Python, AI and Web Development projects.
 
-<p align="left">
-  <a href="https://github.com/BhamareHarshali">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/harshalibhamare">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:harshalibhamare729@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-⭐ Thank you for visiting my profile!
 ---
-## 💻 Coding Profiles
 
-- GitHub: Building projects and contributing code
-- --
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=BhamareHarshali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhamareHarshali&layout=compact&theme=tokyonight&hide_border=true" width="42%"/>
-
-</p>
-
-## 💡 Developer Quote
-
-> "Every expert was once a beginner. Keep learning, keep building."
----
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=BhamareHarshali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=BhamareHarshali\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" width="48%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=BhamareHarshali&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=BhamareHarshali\&layout=compact\&theme=tokyonight\&hide_border=true)" width="42%" /> \</p>
 
 ## 🔥 GitHub Streak
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=BhamareHarshali&theme=tokyonight&hide_border=true"/>
-
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=BhamareHarshali&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=BhamareHarshali\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
+
 ## 🐍 Contribution Snake
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/BhamareHarshali/BhamareHarshali/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/BhamareHarshali/BhamareHarshali/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/BhamareHarshali/BhamareHarshali/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+## 📫 Let's Connect
+
+\<p align="left">   \<a href="[https://github.com/BhamareHarshali](https://github.com/BhamareHarshali)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/harshali-bhamare-157966354/](https://www.linkedin.com/in/harshali-bhamare-157966354/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my GitHub profile!
+&#x20; \<br/>
+&#x20; \<b>Keep Learning. Keep Building. Keep Growing. 🚀\</b>
+\</p>
